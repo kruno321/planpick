@@ -1,0 +1,24 @@
+{
+  "name": "planpick",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build --base=./",
+    "test": "node --test catalog.test.ts",
+    "e2e": "playwright test demo.spec.ts"
+  },
+  "dependencies": {
+    "@tensorpass/aiconnect": "0.1.26",
+    "@tensorpass/aiconnect-react": "0.1.26",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "~6.0.3",
+    "vite": "^8.3.6"
+  }
+}
